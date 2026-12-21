@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=ECE+%2B+CS+Undergrad+%40+SFIT+%26+BITS+Pilani;AIR+1+%E2%80%94+e-Yantra+HoloBattalion+2025-26;Building+at+Hardware+%C3%97+Software+%C3%97+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=ECE+%2B+CS+Undergrad+%40+SFIT+%26+BITS+Pilani;1st+place%2C+e-Yantra+Holo+Battalion+2025-26;Building+at+Hardware+%C3%97+Software+%C3%97+Intelligence" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,18 +21,19 @@ I build across the whole stack, from robots and embedded firmware to AI agents a
 
 ## 🚀 Featured Projects
 
-### 🥇 e-Yantra HoloBattalion: AIR 1 of 449 teams
+### 🥇 e-Yantra Holo Battalion: 1st place
 
-Multi-robot coordination stack for the e-Yantra Robotics Competition 2025-26 at IIT Bombay.
+Three robots that find, carry and stack crates, built by a team of four for the e-Yantra Robotics Competition 2025-26 at IIT Bombay. I led camera tracking, path planning and mission logic, and designed the robot in Fusion 360.
 
-- **Theta\*** global planning and **Behavior Trees** for autonomous mission recovery
-- Decentralized **task allocation in ROS2** so the fleet works as one unit
-- **PID** tuning to close the gap between simulation and a live arena
+- **Theta\*** path planning and **behavior trees** for mission logic
+- Camera tracking with **OpenCV** and ArUco markers
+- A central **ROS2** controller that auctions crates between robots
+- **PID** control tuned for the live arena
 
-<img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Nav2-22314E?style=flat-square" /> <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square" />
-&nbsp; <a href="http://certificate.e-yantra.org/validate/EYRC2025-261774678153.11667ZEWXPKX"><img src="https://img.shields.io/badge/Certificate-Verify-7C3AED?style=flat-square" /></a>
+<img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square" />
+&nbsp; <a href="http://certificate.e-yantra.org/validate/EYRC2025-261774678153.11667ZEWXPKX"><img src="https://img.shields.io/badge/Certificate-Verify-7C3AED?style=flat-square" /></a> <a href="https://eyrc25.e-yantra.org/winners"><img src="https://img.shields.io/badge/Winners_page-Official-7C3AED?style=flat-square" /></a> <a href="https://youtu.be/-HB0K-1eIcw?t=2665"><img src="https://img.shields.io/badge/Finale_run-Watch-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
 
-### 🥈 [Ghosted Movers](https://github.com/AtharvK-28/GameDevHack): 2nd Runner-up at Artificial Arcade
+### 🥉 [Ghosted Movers](https://github.com/AtharvK-28/GameDevHack): 2nd Runner-up at Artificial Arcade
 
 A 3D party game where 2–4 players use their phones as controllers: movers race to haul loot out of a haunted mansion while one player, as the ghost, possesses furniture to stop them. Players join by scanning a QR code; no app install.
 
@@ -120,12 +121,12 @@ More: <a href="https://github.com/Crriminson/Mentra">Mentra</a> ·
 ## 💼 Experience
 
 **Project Intern · SemiX IIT Bombay** &nbsp;<sub>`May – Jul 2026`</sub><br>
-AI PC – Robot Communication Interface: deployed robot learning policies (ACT, Diffusion Policy, SmolVLA, π0) on an Intel AI PC driving a LeRobot SO101 arm, and benchmarked inference across CPU, iGPU and NPU.
+AI PC – Robot Communication Interface: ran robot-learning policies (ACT, Diffusion Policy, SmolVLA) on an Intel AI PC linked to a LeRobot SO101 arm, and benchmarked them on CPU, iGPU and NPU.
 
 ## 🏆 Highlights
 
-- 🥇 **AIR 1**, e-Yantra Robotics Competition 2025-26, IIT Bombay
-- 🥈 **2nd Runner-up**, Artificial Arcade game dev hackathon with *Ghosted Movers*
+- 🥇 **1st place, Holo Battalion theme**, e-Yantra Robotics Competition 2025-26, IIT Bombay
+- 🥉 **2nd Runner-up (3rd place)**, Artificial Arcade game dev hackathon with *Ghosted Movers*
 - 🧠 **Google Cloud Agentic AI Day 2025**, selected participant
 - ⚡ **Convolve 4.0** Pan-IIT AI/ML Hackathon · **Code For Bharat S2** · **Hack This Fall 2024**
 
@@ -135,7 +136,7 @@ AI PC – Robot Communication Interface: deployed robot learning policies (ACT, 
 
 [![Google ADK](https://img.shields.io/badge/Engineer%20AI%20Agents%20with%20ADK-Google-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.credly.com/badges/151f0de2-e98f-417e-92e5-20943a1f3325/linked_in_profile)
 [![Agentic AI Day](https://img.shields.io/badge/Agentic%20AI%20Day%202025-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](https://certificate.hack2skill.com/user/aidayideasubmission/2025H2S06AID-I01938)
-[![eYRC](https://img.shields.io/badge/e--Yantra%202025--26-AIR%201-7C3AED?style=flat-square&logo=ros&logoColor=white)](http://certificate.e-yantra.org/validate/EYRC2025-261774678153.11667ZEWXPKX)
+[![eYRC](https://img.shields.io/badge/e--Yantra%202025--26-1st%20place-7C3AED?style=flat-square&logo=ros&logoColor=white)](http://certificate.e-yantra.org/validate/EYRC2025-261774678153.11667ZEWXPKX)
 [![Convolve 4.0](https://img.shields.io/badge/Convolve%204.0-IIT%20Guwahati-6D28D9?style=flat-square)](https://certificate.givemycertificate.com/c/9212ab1e-8977-46ac-a85e-bc9f60f17a59)
 [![Code For Bharat](https://img.shields.io/badge/Code%20For%20Bharat-Season%202-5B21B6?style=flat-square)](https://certificate.givemycertificate.com/c/c39f681b-921a-43bc-b850-253ccca75614)
 [![CodeClash](https://img.shields.io/badge/CodeClash%202.0-Unstop-7C3AED?style=flat-square)](https://unstop.com/certificate-preview/05e0973c-e25e-4cb1-86a4-ffc8c8a894b0)

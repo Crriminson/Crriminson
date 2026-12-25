@@ -27,7 +27,7 @@ Three robots that find, carry and stack crates, built by a team of four for the 
 
 - **Theta\*** path planning and **behavior trees** for mission logic
 - Camera tracking with **OpenCV** and ArUco markers
-- A central **ROS2** controller that auctions crates between robots
+- A central **ROS2** controller that assigns crates to the robots
 - **PID** control tuned for the live arena
 
 <img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square" />
